@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>COVID-19</title>
+    <link type="text/css" rel="stylesheet" href="/static/font/font.css" />
+    <link type="text/css" rel="stylesheet" href="/static/css/nav.css" />
+    <link type="text/css" rel="stylesheet" href="/static/css/base.css" />
+    <link type="text/css" rel="stylesheet" href="/static/css/arrow.css" />
+    <script src="/static/js/base.js"></script>
+    <script src="/static/js/jquery-3.6.0.min.js"></script>
+    <link rel="shortcut icon" href="/static/images/chiploop tech-logo512.png" width="10" height="10" />
+    <script>
+        function sleep(ms) {
+            return new Promise(resolve => setTimeout(resolve, ms));
+        }
+        async function myFunction() {
+            await sleep(200);
+            nav.style.visibility = 'visible'
+            nav.style.height = '7%'
+            nav.style.opacity = 1
+            main.style.visibility = 'visible'
+            main.style.paddingTop = '7vh'
+            main.style.opacity = 1
+        }
+        onload = myFunction;
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body style="background-color: RGB(242, 251, 255); text-align: center">
+    <div class="all">
+        <div class="goTop" onclick="toTop()">
+            <svg t="1730677339228" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                p-id="1480" width="100%" height="100%">
+                <path
+                    d="M76.8 480L499.2 57.6c6.4-6.4 19.2-6.4 25.6 0L947.2 480c6.4 6.4 12.8 6.4 19.2 6.4 6.4 0 12.8 0 19.2-6.4 12.8-12.8 12.8-25.6 0-38.4L556.8 19.2c-25.6-25.6-76.8-25.6-102.4 0L32 441.6c-6.4 6.4-6.4 25.6 0 38.4s32 12.8 44.8 0zM32 672h108.8v345.6H192V672h108.8v-38.4H32zM499.2 627.2c-57.6 0-102.4 19.2-134.4 57.6-32 38.4-51.2 89.6-51.2 147.2 0 57.6 19.2 102.4 51.2 140.8 32 32 76.8 51.2 128 51.2 57.6 0 102.4-19.2 134.4-57.6s51.2-89.6 51.2-147.2c0-57.6-19.2-102.4-51.2-140.8-25.6-38.4-70.4-51.2-128-51.2z m96 313.6c-25.6 25.6-57.6 38.4-96 38.4s-70.4-12.8-96-44.8c-25.6-25.6-38.4-64-38.4-115.2 0-44.8 12.8-83.2 38.4-115.2 25.6-25.6 57.6-44.8 96-44.8s70.4 12.8 96 38.4c25.6 25.6 32 64 32 115.2 0 64-12.8 96-32 128zM960 659.2c-25.6-19.2-57.6-32-96-32H755.2v384h51.2V864h51.2c38.4 0 76.8-12.8 102.4-32 25.6-25.6 38.4-51.2 38.4-89.6 0-32-12.8-64-38.4-83.2z m-38.4 147.2c-12.8 12.8-38.4 19.2-70.4 19.2h-44.8V672h51.2c57.6 0 89.6 25.6 89.6 76.8 0 25.6-12.8 44.8-25.6 57.6z"
+                    p-id="1481"></path>
+            </svg>
+        </div>
+        <script>
+            var goTop = document.querySelector('.goTop')
+            window.onscroll = function () {
+                var height = document.documentElement.scrollTop || document.body.scrollTop
+                if (height >= 300) {
+                    goTop.style.visibility = 'visible'
+                    goTop.style.height = '50px'
+                    goTop.style.width = '50px'
+                    goTop.style.opacity = 1
+                } else {
+                    goTop.style.height = '0px'
+                    goTop.style.width = '0px'
+                    goTop.style.visibility = 'hidden'
+                    goTop.style.opacity = 0
+                }
+            }
+        </script>
+        <div id="header"></div>
+        <div id="main" class="main">
+            <div style="text-align: left; width: 80%; margin-left: 10%;">
+                <h2 style="font-family: SmileySans">COVID-19</h2>
+                <hr style="text-align: center" width="100%" color="#987cb9" size="3" />
+                <h1 style="
+              text-align: center;
+              font-family: SmileySans;
+              margin-top: 2rem;
+              margin-bottom: 2rem;
+            ">
+                    Life in COVID-19
+                </h1>
+                <p style="margin-top: 20px;">
+                    Speaking of discrimination brings us to the Yellow Peril Theory and the Red Scare, two targeted
+                    discrimination that does not have any tenable evidence or basis to start persecuting and oppressing
+                    specific groups of people. How similar it is to the case mentioned above, where the innocent people
+                    need to prove their innocence on their own rather than needing the persecutors to produce evidence,
+                    which is significantly harder to prove questionable because it requires eliminating all
+                    possibilities of not being innocent in order to prove innocence. Since the new crown outbreak was
+                    reported in Wuhan, China, when it first began, Chinese people have been associated with the
+                    infection in the United States and elsewhere. Many initial reports referred to the disease as the
+                    "Wuhan virus" or the "Chinese virus" that was even included in statements by Former President Donald
+                    Trump. This is not the first time this has happened, as many countries did not report the previous
+                    H1N1 pandemic because it was during a war. Spain, where the outbreak was first reported, was used as
+                    the site of the epidemic and the location of "Patient Zero," and thus was incorrectly referred to as
+                    the H1N1 pandemic. The H1N1 pandemic was incorrectly called the "Spanish Flu". Hate crimes against
+                    Asians during COVID-19 highlight how Asian Americans continue to be viewed as deviants and suspects.
+                    In addition to the anxiety, economic instability, and risk of disease experienced by all Americans
+                    during COVID-19, this may be an additional burden for Asian Americans. Furthermore, the factor is
+                    likely to be culturally embedded racial discrimination. <a class="QuoLink"
+                        href="/Refrence#Tessler"><i>(Tessler, 2020)</i></a> So it seems that despite the
+                    nearly 100-year gap, there is still a great deal of racism in the United States, although the target
+                    has shifted.
+                </p>
+                <iframe
+                    src="https://ourworldindata.org/explorers/covid?time=earliest&Metric=Excess+mortality+%28estimates%29&Interval=Cumulative&Relative+to+population=true&country=USA~BRA~JPN~DEU&tab=map&hideControls=true"
+                    loading="lazy" style="width: 100%; height: 600px; border: 0px none;"
+                    allow="web-share; clipboard-write"></iframe>
+            </div>
+        </div>
+        <div id="footer">
+            <div class="footer"
+                style="font-size:10px;clear:both;text-align:center;background-color: rgba(229, 244, 253, 0.6);color: black;position:fixed;width:100%;">
+                Designed by Xinwen Alex Yao©Chiploop.net hello my {{.}}-th visiter</div>
+        </div>
+    </div>
+    <script>
+        $("#header").load("/static/head/en-header.html");
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+
+  .arrow {
+    position: relative;
+    background: linear-gradient(
+      45deg,
+      rgba(251, 210, 73, 0) 0%,
+      #23e7f54a 100%
+    );
+    display: block;
+    height: 71px;
+    width: 435px;
+    /* margin-left: -32px; */
+    transition: opacity 0.6s, visibility 0.2s, all 0.5s;
+  }
+   
+  /* 左箭头方向修正 */
+  .arrow::after  {
+    border-bottom: 35px solid transparent;
+    border-left: 35px solid #23e7f54a;
+    border-top: 35px solid transparent;
+    content: '';
+    height: 0;
+    left: 435px;
+    position: absolute;
+    top: 0px;
+  }
+  .arrow-container{
+    transition: opacity 0.6s, visibility 0.2s, all 0.5s;
+    width: 435px;
+  }
+  /* 悬停互动效果 */
+  .arrow-container:hover {
+    opacity: 0.8;
+    cursor: pointer;
+    padding-left: 10vw;
+    width: calc(435px+10vw);
+  }

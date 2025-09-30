@@ -1,0 +1,3 @@
+[submodule "alexporf.chiploop.net"]
+	path = alexporf.chiploop.net
+	url = git@github.com:alex04130/alexporf.chiploop.net.git

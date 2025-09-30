@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title></title>
+  <style>
+    .message:hover {
+      color: blue;
+    }
+
+    .message {
+      color: red;
+    }
+  </style>
+</head>
+
+<body style="height: 100%; width: 100%">
+  <div style="height: 100%; width: 100%">
+    <h1>
+      404 无法找到文件
+
+      <br />
+      404 not found
+    </h1>
+    <div class="message" style="width: 100%; display: flex; justify-content: center">
+      <div>
+        Error message: <br />
+        requesting full URI: {{.Fullurl}}
+        <br />
+        requesting last path segment: {{.Lasturi}}
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

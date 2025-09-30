@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>the Great Depression</title>
+    <link type="text/css" rel="stylesheet" href="/static/font/font.css" />
+    <link type="text/css" rel="stylesheet" href="/static/css/nav.css" />
+    <link type="text/css" rel="stylesheet" href="/static/css/base.css" />
+    <link type="text/css" rel="stylesheet" href="/static/css/arrow.css" />
+    <script src="/static/js/base.js"></script>
+    <script src="/static/js/jquery-3.6.0.min.js"></script>
+    <link rel="shortcut icon" href="/static/images/chiploop tech-logo512.png" width="10" height="10" />
+    <script>
+        function sleep(ms) {
+            return new Promise(resolve => setTimeout(resolve, ms));
+        }
+        async function myFunction() {
+            await sleep(200);
+            nav.style.visibility = 'visible'
+            nav.style.height = '7%'
+            nav.style.opacity = 1
+            main.style.visibility = 'visible'
+            main.style.paddingTop = '7vh'
+            main.style.opacity = 1
+        }
+        onload = myFunction;
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        .tooltip {
+            position: relative;
+            display: inline-block;
+            text-decoration: none;
+            color: black;
+        }
+
+        .tooltip .tooltiptext {
+            visibility: hidden;
+            width: 120px;
+            background-color: black;
+            color: #fff;
+            text-align: center;
+            border-radius: 6px;
+            padding: 5px 0;
+            position: absolute;
+            z-index: 1;
+            bottom: 100%;
+            left: 50%;
+            margin-left: -60px;
+        }
+
+        .tooltip .tooltiptext::after {
+            content: "";
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            margin-left: -5px;
+            border-width: 5px;
+            border-style: solid;
+            border-color: black transparent transparent transparent;
+        }
+
+        .tooltip .tooltiptext {
+            opacity: 0;
+            transition: opacity 1s;
+        }
+
+        .tooltip:hover .tooltiptext {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+</head>
+
+<body style="background-color: RGB(242, 251, 255); text-align: center">
+    <div class="all">
+        <div class="goTop" onclick="toTop()">
+            <svg t="1730677339228" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                p-id="1480" width="100%" height="100%">
+                <path
+                    d="M76.8 480L499.2 57.6c6.4-6.4 19.2-6.4 25.6 0L947.2 480c6.4 6.4 12.8 6.4 19.2 6.4 6.4 0 12.8 0 19.2-6.4 12.8-12.8 12.8-25.6 0-38.4L556.8 19.2c-25.6-25.6-76.8-25.6-102.4 0L32 441.6c-6.4 6.4-6.4 25.6 0 38.4s32 12.8 44.8 0zM32 672h108.8v345.6H192V672h108.8v-38.4H32zM499.2 627.2c-57.6 0-102.4 19.2-134.4 57.6-32 38.4-51.2 89.6-51.2 147.2 0 57.6 19.2 102.4 51.2 140.8 32 32 76.8 51.2 128 51.2 57.6 0 102.4-19.2 134.4-57.6s51.2-89.6 51.2-147.2c0-57.6-19.2-102.4-51.2-140.8-25.6-38.4-70.4-51.2-128-51.2z m96 313.6c-25.6 25.6-57.6 38.4-96 38.4s-70.4-12.8-96-44.8c-25.6-25.6-38.4-64-38.4-115.2 0-44.8 12.8-83.2 38.4-115.2 25.6-25.6 57.6-44.8 96-44.8s70.4 12.8 96 38.4c25.6 25.6 32 64 32 115.2 0 64-12.8 96-32 128zM960 659.2c-25.6-19.2-57.6-32-96-32H755.2v384h51.2V864h51.2c38.4 0 76.8-12.8 102.4-32 25.6-25.6 38.4-51.2 38.4-89.6 0-32-12.8-64-38.4-83.2z m-38.4 147.2c-12.8 12.8-38.4 19.2-70.4 19.2h-44.8V672h51.2c57.6 0 89.6 25.6 89.6 76.8 0 25.6-12.8 44.8-25.6 57.6z"
+                    p-id="1481"></path>
+            </svg>
+        </div>
+        <script>
+            var goTop = document.querySelector('.goTop')
+            window.onscroll = function () {
+                var height = document.documentElement.scrollTop || document.body.scrollTop
+                if (height >= 300) {
+                    goTop.style.visibility = 'visible'
+                    goTop.style.height = '50px'
+                    goTop.style.width = '50px'
+                    goTop.style.opacity = 1
+                } else {
+                    goTop.style.height = '0px'
+                    goTop.style.width = '0px'
+                    goTop.style.visibility = 'hidden'
+                    goTop.style.opacity = 0
+                }
+            }
+        </script>
+        <div id="header"></div>
+        <div id="main" class="main">
+            <div style="text-align: left; width: 80%; margin-left: 10%;">
+                <h2 style="font-family: SmileySans">The Great Depression</h2>
+                <hr style="text-align: center" width="100%" color="#987cb9" size="3" />
+                <h1 style="
+              text-align: center;
+              font-family: SmileySans;
+              margin-top: 2rem;
+              margin-bottom: 2rem;
+            ">
+                    People's life in the Great Depression
+                </h1>
+                <p style="margin-top: 20px;">
+                    In October 1929, the US stock market crashed, precipitating the most serious economic crisis in
+                    history. Banks began to fail, businesses closed, and workers across the nation lost their jobs.
+                    <a class="QuoLink" href="/Refrence#Murphy"><i>(Murphy, 2020)</i></a> When the economy declines,
+                    existing racial disparities typically expand, suggesting
+                    that economic scarcity may promote racial discrimination. <a class="QuoLink"
+                        href="/Refrence#Krosch"><i>(Krosch, 2017)</i></a> People lose patience with
+                    other people's situations because they do not have money. Most people will focus on their own
+                    benefits, which is why people begin to discriminate in all sorts of ways in times of economic
+                    recession. The United States was amid an economic crisis in the early 1930s when many banks and
+                    businesses failed overnight, food relief was plentiful throughout the country, the nation's
+                    unemployed population reached its peak, and minorities were discriminated against by legislation.
+                    The overall effects of unemployment, and social conflict in the United States became even more
+                    serious than before. Relatively speaking, when the economy improves, people begin to have the energy
+                    to look after the lives and interests of others, which is why better economic times produce more
+                    tolerance for minorities and even "political correctness ." Since 2009, there has been no systemic
+                    economic crisis or collapse in the United States for the time being. Society has also been more
+                    tolerant of individuals in an okay economy. So, there will be more inclusiveness for the so-called
+                    political correctness for groups like women, which is one of the reasons for the possibility of
+                    wrongful convictions and miscarriages of justice. Although they vary, they are all violations of the
+                    fundamental rights of the person under suspicion. It is a very strange thing to proceed directly to
+                    a guilty verdict against a suspect without sufficient evidence. This also seems to have some
+                    relevance to the racial logic embedded within the culture <a class="QuoLink"
+                        href="/Refrence#Tessler"><i>(Tessler, 643)</i></a>.
+                </p>
+                <p style="margin-top: 20px;">
+                    The time right before the Great Depression was the 1920s, commonly known as the Roaring Twenties
+                    when the economy created a large income gap between the rich and the poor. Numerous investment
+                    opportunities were found in the newly formed mass-production industries, making the stock market
+                    more prosperous. In the 1920s, 80% of American households had little or no savings, and only 12% to
+                    1% of Americans controlled more than a third of the wealth.<a class="QuoLink"
+                        href="/Refrence#Pima"><i>(Pima, p.119)</i></a> This led to a financial
+                    game that would soon come crashing down, but even before it did, it was easy to see through the
+                    current state of stocks that only
+                    <a href="/why" class="tooltip">the rich would get richer, while the poor would get poorer<span
+                            class="tooltiptext">Why?</span></a>. The
+                    booming economy gave rise to vast amounts of overspending and lending, which gave rise to the
+                    hedonistic lifestyle of the time. Along with creating a substantial economic bubble came an
+                    unprecedented wave of industrialization, and the population's exuberant consumer demand and desire
+                    to consume gave rise to unique social relations and states. After the end of World War I, the market
+                    became more prominent, and the labor force became more robust because of the return of soldiers. The
+                    development of capitalism reached unprecedented heights. Pursuing finance and capital led to a rapid
+                    rise in stocks, and more people became involved in the financial markets. At the same time, new
+                    scientific and technological developments and infrastructural developments acted as catalysts to
+                    accelerate the process. At a time when Americans were generally reveling in the accumulation of
+                    wealth and luxury, some began to notice the hypocrisy and greed of the prevailing social climate and
+                    satirize it through literary means. One such work was Main Street published in 1920 by author
+                    Sinclair Lewis. The novel satirizes the ignorance and stupidity of the many townspeople living in a
+                    Midwestern town. The extravagance and lethargy of the upper classes infected the entire country
+                    simultaneously. Although the lower classes did not benefit much from this financial bubble, the
+                    overall shape of society had changed. There were no racial equality movements or events in the 1920s
+                    like the Montgomery Bus Boycott that had rocked the entire country, and although the Fifteenth
+                    Amendment had provided for the "The right of citizens of the United States to vote shall not be
+                    denied or abridged by the United States or by any State on account of race, color, or previous
+                    condition of servitude." but racial segregation is still severe in the United States. There even
+                    were restrooms and schools for people of color and whites, and in public transportation, the people
+                    were separated by color differences. Such segregation, even with all the propaganda for equality,
+                    could not change the racism that was prevalent at the time, which led to cases such as McMillian's
+                    trial and the Scottsboro case.
+                </p>
+                <div style="
+                        width: 100%;
+                        display: flex;
+                        flex-grow: 1;
+                        flex-wrap:wrap;
+                        align-items: center;
+                        justify-content: center;
+                      ">
+                    <a style="max-width: 33%;max-height: 30vh;"
+                        href="https://www.historydefined.net/iconic-photos-of-the-great-depression/"><img
+                            style="max-width: 100%;max-height: 30vh;"
+                            src="https://www.historydefined.net/wp-content/uploads/2023/10/depression-1.webp" /></a>
+                    <a style="max-width: 33%;max-height: 30vh;"
+                        href="https://www.historydefined.net/iconic-photos-of-the-great-depression/"><img
+                            style="max-width: 100%;max-height: 30vh;"
+                            src="https://www.historydefined.net/wp-content/uploads/2023/10/Screenshot-1-7-e1669813407972-pyh489piiveqtxaiklr41lf62326g7iafqq7s1diz8.png" /><br>31
+                        Iconic Photos Of The Great Depression</a>
+                    <a style="max-width: 33%;max-height: 30vh;"
+                        href='https://www.macrotrends.net/2484/dow-jones-crash-1929-bear-market'><img
+                            style="max-width: 100%;max-height: 30vh;"
+                            src="/static/images/dow-jones-crash-1929-bear-market-2025-04-23-macrotrends.png" /><br>Dow
+                        Jones
+                        - 1929 Crash
+                        and Bear Market</a>
+                </div>
+                <br>
+                <br>
+            </div>
+        </div>
+        <div id="footer">
+            <div class="footer"
+                style="font-size:10px;clear:both;text-align:center;background-color: rgba(229, 244, 253, 0.6);color: black;position:fixed;width:100%;">
+                Designed by Xinwen Alex Yao©Chiploop.net hello my {{.}}-th visiter</div>
+        </div>
+    </div>
+    <script>
+        $("#header").load("/static/head/en-header.html");
+    </script>
+</body>
+
+</html>
